@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ecom Crafts — Marketplace</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">Ecom<span>Crafts</span></div>
+    <div class="search-wrap">
+      <input id="searchInput" placeholder="Search for crafts, origami, paper flowers..." />
+      <button id="searchBtn">Search</button>
+    </div>
+    <div class="user-actions">
+      <button id="themeToggle" class="icon-btn">🌙</button>
+      <button id="loginBtn" class="primary">Login / Register</button>
+      <button id="cartBtn" class="icon-btn">🛒</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <aside class="sidebar card">
+      <h3>Categories</h3>
+      <ul id="categories">
+        <li data-tag="origami">Origami</li>
+        <li data-tag="paper">Paper Crafts</li>
+        <li data-tag="decor">Decor</li>
+        <li data-tag="kids">Kids</li>
+        <li data-tag="college">College Students</li>
+      </ul>
+      <hr/>
+      <h3>Filters</h3>
+      <div class="filter">
+        <label>Price</label>
+        <input id="priceMin" placeholder="Min" type="number" />
+        <input id="priceMax" placeholder="Max" type="number" />
+      </div>
+      <button id="applyFilter" class="btn">Apply</button>
+    </aside>
+
+    <section class="catalog">
+      <div class="hero card">
+        <div class="hero-left">
+          <h1>Handmade crafts by kids, students & creators</h1>
+          <p>Discover unique origami, paper art, and custom crafts. Support small creators.</p>
+          <div class="hero-actions">
+            <button id="exploreBtn" class="primary">Explore</button>
+            <button id="sellBtn" class="btn">Sell on EcomCrafts</button>
+          </div>
+        </div>
+        <div class="hero-right">
+          <img src="assets/sample3.svg" alt="hero"/>
+        </div>
+      </div>
+
+      <div id="productGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <!-- Login Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content card">
+      <h3 id="modalTitle">Login / Register</h3>
+      <input id="m_name" placeholder="Name (for register)" />
+      <input id="m_email" placeholder="Email" />
+      <input id="m_pass" placeholder="Password" type="password" />
+      <select id="m_role"><option value="buyer">Buyer</option><option value="seller">Seller</option></select>
+      <div style="display:flex;gap:8px">
+        <button id="m_register" class="primary">Register</button>
+        <button id="m_login" class="btn">Login</button>
+        <button id="m_close" class="btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
